@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Interactive Quiz</h1>
+        <div id="timer">Time left: 10s</div>
+        <div id="question-container">
+            <div id="question"></div>
+            <div id="options"></div>
+        </div>
+        <div id="controls">
+            <button id="next-btn" disabled>Next</button>
+            <button id="submit-btn" style="display: none;">Submit Quiz</button>
+        </div>
+        <div id="result" style="display: none;">
+            <h2>Your Score: <span id="score"></span></h2>
+            <h3>Grade: <span id="grade"></span></h3>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html></content>
